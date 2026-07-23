@@ -1,0 +1,11 @@
+{
+    "resumes_processed": 20,
+    "jobs_processed": 20,
+    "resume_skills_extracted": 1051,
+    "resume_skills_mapped": 1045,
+    "job_skills_extracted": 365,
+    "job_skills_mapped": 365,
+    "total_skills_processed": 1416,
+    "total_skills_mapped": 1410,
+    "ontology_mapping_rate": 99.58
+}

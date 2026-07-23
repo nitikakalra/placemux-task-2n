@@ -1,0 +1,3852 @@
+[
+    {
+        "job_id": 3902668440,
+        "job_title": "Sr Human Resource Generalist",
+        "raw_job_skills": [
+            "employee relations",
+            "talent acquisition",
+            "performance management",
+            "compensation and benefits",
+            "employment laws and regulations",
+            "analytical skills",
+            "employee benefits administration",
+            "HR policies and procedures",
+            "recruitment strategies",
+            "FMLA",
+            "ADA",
+            "communication",
+            "interpersonal skills",
+            "collaboration",
+            "influence",
+            "change management",
+            "professional development",
+            "payroll processing",
+            "job design",
+            "salary administration",
+            "human capital management system",
+            "HR audits and assessments",
+            "FLSA",
+            "ERISA",
+            "EEOC guidelines",
+            "confidentiality",
+            "intellectual curiosity"
+        ],
+        "canonical_job_skills": [
+            "Employee Relations",
+            "Talent Acquisition",
+            "Performance Management",
+            "Compensation And Benefits",
+            "Employment Laws And Regulations",
+            "Analytical Skills",
+            "Employee Benefits Administration",
+            "Hr Policies And Procedures",
+            "Recruitment Strategies",
+            "Fmla",
+            "Ada",
+            "Communication",
+            "Interpersonal Skills",
+            "Collaboration",
+            "Influence",
+            "Change Management",
+            "Professional Development",
+            "Payroll Processing",
+            "Job Design",
+            "Salary Administration",
+            "Human Capital Management System",
+            "Hr Audits And Assessments",
+            "Flsa",
+            "Erisa",
+            "Eeoc Guidelines",
+            "Confidentiality",
+            "Intellectual Curiosity"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "employee relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "talent acquisition",
+                "canonical_skill": "Talent Acquisition",
+                "skill_id": "talent acquisition",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "performance management",
+                "canonical_skill": "Performance Management",
+                "skill_id": "performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compensation and benefits",
+                "canonical_skill": "Compensation And Benefits",
+                "skill_id": "compensation and benefits",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employment laws and regulations",
+                "canonical_skill": "Employment Laws And Regulations",
+                "skill_id": "employment laws and regulations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "analytical skills",
+                "canonical_skill": "Analytical Skills",
+                "skill_id": "analytical skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee benefits administration",
+                "canonical_skill": "Employee Benefits Administration",
+                "skill_id": "employee benefits administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR policies and procedures",
+                "canonical_skill": "Hr Policies And Procedures",
+                "skill_id": "hr policies and procedures",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "recruitment strategies",
+                "canonical_skill": "Recruitment Strategies",
+                "skill_id": "recruitment strategies",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "FMLA",
+                "canonical_skill": "Fmla",
+                "skill_id": "fmla",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "ADA",
+                "canonical_skill": "Ada",
+                "skill_id": "ada",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "interpersonal skills",
+                "canonical_skill": "Interpersonal Skills",
+                "skill_id": "interpersonal skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "influence",
+                "canonical_skill": "Influence",
+                "skill_id": "influence",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "change management",
+                "canonical_skill": "Change Management",
+                "skill_id": "change management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "professional development",
+                "canonical_skill": "Professional Development",
+                "skill_id": "professional development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "payroll processing",
+                "canonical_skill": "Payroll Processing",
+                "skill_id": "payroll processing",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "job design",
+                "canonical_skill": "Job Design",
+                "skill_id": "job design",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "salary administration",
+                "canonical_skill": "Salary Administration",
+                "skill_id": "salary administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "human capital management system",
+                "canonical_skill": "Human Capital Management System",
+                "skill_id": "human capital management system",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR audits and assessments",
+                "canonical_skill": "Hr Audits And Assessments",
+                "skill_id": "hr audits and assessments",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "FLSA",
+                "canonical_skill": "Flsa",
+                "skill_id": "flsa",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "ERISA",
+                "canonical_skill": "Erisa",
+                "skill_id": "erisa",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "EEOC guidelines",
+                "canonical_skill": "Eeoc Guidelines",
+                "skill_id": "eeoc guidelines",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "confidentiality",
+                "canonical_skill": "Confidentiality",
+                "skill_id": "confidentiality",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "intellectual curiosity",
+                "canonical_skill": "Intellectual Curiosity",
+                "skill_id": "intellectual curiosity",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905823748,
+        "job_title": "Human Resources Manager",
+        "raw_job_skills": [
+            "Talent Acquisition",
+            "Employee Performance Management",
+            "Legal Compliance",
+            "Payroll Processing",
+            "Microsoft Office",
+            "Policy Development",
+            "Training and Development",
+            "Background Checks",
+            "Collaboration",
+            "Communication",
+            "Problem Solving",
+            "Leadership",
+            "Organizational Skills",
+            "Attention to Detail",
+            "Adaptability",
+            "SHRM-CP Certification"
+        ],
+        "canonical_job_skills": [
+            "Talent Acquisition",
+            "Employee Performance Management",
+            "Legal Compliance",
+            "Payroll Processing",
+            "Microsoft Office",
+            "Policy Development",
+            "Training And Development",
+            "Background Checks",
+            "Collaboration",
+            "Communication",
+            "Problem Solving",
+            "Leadership",
+            "Organizational Skills",
+            "Attention To Detail",
+            "Adaptability",
+            "Shrm-Cp Certification"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Talent Acquisition",
+                "canonical_skill": "Talent Acquisition",
+                "skill_id": "talent acquisition",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Employee Performance Management",
+                "canonical_skill": "Employee Performance Management",
+                "skill_id": "employee performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Legal Compliance",
+                "canonical_skill": "Legal Compliance",
+                "skill_id": "legal compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Payroll Processing",
+                "canonical_skill": "Payroll Processing",
+                "skill_id": "payroll processing",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Office",
+                "canonical_skill": "Microsoft Office",
+                "skill_id": "microsoft office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Policy Development",
+                "canonical_skill": "Policy Development",
+                "skill_id": "policy development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Training and Development",
+                "canonical_skill": "Training And Development",
+                "skill_id": "training and development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Background Checks",
+                "canonical_skill": "Background Checks",
+                "skill_id": "background checks",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem Solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Organizational Skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Attention to Detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "SHRM-CP Certification",
+                "canonical_skill": "Shrm-Cp Certification",
+                "skill_id": "shrm-cp certification",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905854799,
+        "job_title": "Director of Human Resources",
+        "raw_job_skills": [
+            "Human Resources Management",
+            "Recruitment",
+            "Employee Relations",
+            "Performance Management",
+            "Compliance with Labor Laws",
+            "Data Management",
+            "Training & Development",
+            "Payroll Management",
+            "Project Management",
+            "Computer Skills",
+            "Communication",
+            "Team Building",
+            "Attention to Detail",
+            "Problem Solving",
+            "Conflict Management",
+            "Leadership",
+            "Time Management",
+            "Collaboration",
+            "Motivation",
+            "Adaptability"
+        ],
+        "canonical_job_skills": [
+            "Human Resources Management",
+            "Recruitment",
+            "Employee Relations",
+            "Performance Management",
+            "Compliance With Labor Laws",
+            "Data Management",
+            "Training & Development",
+            "Payroll Management",
+            "Project Management",
+            "Computer Skills",
+            "Communication",
+            "Team Building",
+            "Attention To Detail",
+            "Problem Solving",
+            "Conflict Management",
+            "Leadership",
+            "Time Management",
+            "Collaboration",
+            "Motivation",
+            "Adaptability"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Human Resources Management",
+                "canonical_skill": "Human Resources Management",
+                "skill_id": "human resources management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Recruitment",
+                "canonical_skill": "Recruitment",
+                "skill_id": "recruitment",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Employee Relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Performance Management",
+                "canonical_skill": "Performance Management",
+                "skill_id": "performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Compliance with Labor Laws",
+                "canonical_skill": "Compliance With Labor Laws",
+                "skill_id": "compliance with labor laws",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Data Management",
+                "canonical_skill": "Data Management",
+                "skill_id": "data management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Training & Development",
+                "canonical_skill": "Training & Development",
+                "skill_id": "training & development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Payroll Management",
+                "canonical_skill": "Payroll Management",
+                "skill_id": "payroll management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Project Management",
+                "canonical_skill": "Project Management",
+                "skill_id": "project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Computer Skills",
+                "canonical_skill": "Computer Skills",
+                "skill_id": "computer skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Team Building",
+                "canonical_skill": "Team Building",
+                "skill_id": "team building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Attention to Detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem Solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Conflict Management",
+                "canonical_skill": "Conflict Management",
+                "skill_id": "conflict management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Time Management",
+                "canonical_skill": "Time Management",
+                "skill_id": "time management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Motivation",
+                "canonical_skill": "Motivation",
+                "skill_id": "motivation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905834061,
+        "job_title": "Chief Human Resources Officer",
+        "raw_job_skills": [
+            "talent management",
+            "organizational development",
+            "HR compliance",
+            "HR technology systems",
+            "data-driven HR analytics",
+            "compensation and benefits strategies",
+            "strategic HR planning",
+            "workforce planning",
+            "employee development",
+            "performance management",
+            "leadership",
+            "communication",
+            "collaboration",
+            "creativity",
+            "inclusivity",
+            "change management",
+            "employee engagement",
+            "problem solving"
+        ],
+        "canonical_job_skills": [
+            "Talent Management",
+            "Organizational Development",
+            "Hr Compliance",
+            "Hr Technology Systems",
+            "Data-Driven Hr Analytics",
+            "Compensation And Benefits Strategies",
+            "Strategic Hr Planning",
+            "Workforce Planning",
+            "Employee Development",
+            "Performance Management",
+            "Leadership",
+            "Communication",
+            "Collaboration",
+            "Creativity",
+            "Inclusivity",
+            "Change Management",
+            "Employee Engagement",
+            "Problem Solving"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "talent management",
+                "canonical_skill": "Talent Management",
+                "skill_id": "talent management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational development",
+                "canonical_skill": "Organizational Development",
+                "skill_id": "organizational development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR compliance",
+                "canonical_skill": "Hr Compliance",
+                "skill_id": "hr compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR technology systems",
+                "canonical_skill": "Hr Technology Systems",
+                "skill_id": "hr technology systems",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data-driven HR analytics",
+                "canonical_skill": "Data-Driven Hr Analytics",
+                "skill_id": "data-driven hr analytics",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compensation and benefits strategies",
+                "canonical_skill": "Compensation And Benefits Strategies",
+                "skill_id": "compensation and benefits strategies",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "strategic HR planning",
+                "canonical_skill": "Strategic Hr Planning",
+                "skill_id": "strategic hr planning",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "workforce planning",
+                "canonical_skill": "Workforce Planning",
+                "skill_id": "workforce planning",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee development",
+                "canonical_skill": "Employee Development",
+                "skill_id": "employee development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "performance management",
+                "canonical_skill": "Performance Management",
+                "skill_id": "performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "creativity",
+                "canonical_skill": "Creativity",
+                "skill_id": "creativity",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "inclusivity",
+                "canonical_skill": "Inclusivity",
+                "skill_id": "inclusivity",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "change management",
+                "canonical_skill": "Change Management",
+                "skill_id": "change management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee engagement",
+                "canonical_skill": "Employee Engagement",
+                "skill_id": "employee engagement",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3906250451,
+        "job_title": "Human Resources Generalist (Hybrid Role)",
+        "raw_job_skills": [
+            "Microsoft Office",
+            "Data analysis",
+            "Employee onboarding",
+            "Strategic thinking",
+            "Problem solving",
+            "Time management",
+            "Attention to detail",
+            "Communication",
+            "Customer service",
+            "Interpersonal skills",
+            "Independence",
+            "HRIS systems",
+            "Organizational development",
+            "Change management",
+            "Compliance reporting",
+            "Performance management",
+            "Job description creation",
+            "Employee investigations",
+            "Conflict negotiation",
+            "Confidentiality"
+        ],
+        "canonical_job_skills": [
+            "Microsoft Office",
+            "Data Analysis",
+            "Employee Onboarding",
+            "Strategic Thinking",
+            "Problem Solving",
+            "Time Management",
+            "Attention To Detail",
+            "Communication",
+            "Customer Service",
+            "Interpersonal Skills",
+            "Independence",
+            "Hris Systems",
+            "Organizational Development",
+            "Change Management",
+            "Compliance Reporting",
+            "Performance Management",
+            "Job Description Creation",
+            "Employee Investigations",
+            "Conflict Negotiation",
+            "Confidentiality"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Microsoft Office",
+                "canonical_skill": "Microsoft Office",
+                "skill_id": "microsoft office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Data analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Employee onboarding",
+                "canonical_skill": "Employee Onboarding",
+                "skill_id": "employee onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Strategic thinking",
+                "canonical_skill": "Strategic Thinking",
+                "skill_id": "strategic thinking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Time management",
+                "canonical_skill": "Time Management",
+                "skill_id": "time management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Customer service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Interpersonal skills",
+                "canonical_skill": "Interpersonal Skills",
+                "skill_id": "interpersonal skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Independence",
+                "canonical_skill": "Independence",
+                "skill_id": "independence",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS systems",
+                "canonical_skill": "Hris Systems",
+                "skill_id": "hris systems",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Organizational development",
+                "canonical_skill": "Organizational Development",
+                "skill_id": "organizational development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Change management",
+                "canonical_skill": "Change Management",
+                "skill_id": "change management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Compliance reporting",
+                "canonical_skill": "Compliance Reporting",
+                "skill_id": "compliance reporting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Performance management",
+                "canonical_skill": "Performance Management",
+                "skill_id": "performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Job description creation",
+                "canonical_skill": "Job Description Creation",
+                "skill_id": "job description creation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Employee investigations",
+                "canonical_skill": "Employee Investigations",
+                "skill_id": "employee investigations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Conflict negotiation",
+                "canonical_skill": "Conflict Negotiation",
+                "skill_id": "conflict negotiation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Confidentiality",
+                "canonical_skill": "Confidentiality",
+                "skill_id": "confidentiality",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3901389277,
+        "job_title": "Human Resources Manager",
+        "raw_job_skills": [
+            "HR management",
+            "talent acquisition",
+            "labor compliance",
+            "employee relations",
+            "benefits administration",
+            "payroll management",
+            "safety procedures",
+            "communication",
+            "leadership",
+            "teamwork",
+            "problem solving",
+            "organizational skills",
+            "attention to detail",
+            "flexibility",
+            "positive attitude",
+            "self-starter",
+            "ERP software",
+            "Excel",
+            "O365 tools",
+            "discrepancy resolution",
+            "customer relations"
+        ],
+        "canonical_job_skills": [
+            "Hr Management",
+            "Talent Acquisition",
+            "Labor Compliance",
+            "Employee Relations",
+            "Benefits Administration",
+            "Payroll Management",
+            "Safety Procedures",
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Problem Solving",
+            "Organizational Skills",
+            "Attention To Detail",
+            "Flexibility",
+            "Positive Attitude",
+            "Self-Starter",
+            "Erp Software",
+            "Excel",
+            "O365 Tools",
+            "Discrepancy Resolution",
+            "Customer Relations"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "HR management",
+                "canonical_skill": "Hr Management",
+                "skill_id": "hr management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "talent acquisition",
+                "canonical_skill": "Talent Acquisition",
+                "skill_id": "talent acquisition",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "labor compliance",
+                "canonical_skill": "Labor Compliance",
+                "skill_id": "labor compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "benefits administration",
+                "canonical_skill": "Benefits Administration",
+                "skill_id": "benefits administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "payroll management",
+                "canonical_skill": "Payroll Management",
+                "skill_id": "payroll management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "safety procedures",
+                "canonical_skill": "Safety Procedures",
+                "skill_id": "safety procedures",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "flexibility",
+                "canonical_skill": "Flexibility",
+                "skill_id": "flexibility",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "positive attitude",
+                "canonical_skill": "Positive Attitude",
+                "skill_id": "positive attitude",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "self-starter",
+                "canonical_skill": "Self-Starter",
+                "skill_id": "self-starter",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "ERP software",
+                "canonical_skill": "Erp Software",
+                "skill_id": "erp software",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Excel",
+                "canonical_skill": "Excel",
+                "skill_id": "excel",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "O365 tools",
+                "canonical_skill": "O365 Tools",
+                "skill_id": "o365 tools",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "discrepancy resolution",
+                "canonical_skill": "Discrepancy Resolution",
+                "skill_id": "discrepancy resolution",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "customer relations",
+                "canonical_skill": "Customer Relations",
+                "skill_id": "customer relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3902348043,
+        "job_title": "Human Resources Generalist",
+        "raw_job_skills": [
+            "Microsoft Office",
+            "communication",
+            "attention to detail",
+            "professionalism",
+            "recruitment",
+            "training",
+            "onboarding",
+            "performance management",
+            "HRIS (Ceridian/Dayforce)",
+            "benefits administration",
+            "knowledge of HR laws",
+            "employee relations",
+            "time management",
+            "teamwork",
+            "confidentiality",
+            "stress management",
+            "initiative",
+            "relationship building",
+            "collaboration"
+        ],
+        "canonical_job_skills": [
+            "Microsoft Office",
+            "Communication",
+            "Attention To Detail",
+            "Professionalism",
+            "Recruitment",
+            "Training",
+            "Onboarding",
+            "Performance Management",
+            "Hris (Ceridian/Dayforce)",
+            "Benefits Administration",
+            "Knowledge Of Hr Laws",
+            "Employee Relations",
+            "Time Management",
+            "Teamwork",
+            "Confidentiality",
+            "Stress Management",
+            "Initiative",
+            "Relationship Building",
+            "Collaboration"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Microsoft Office",
+                "canonical_skill": "Microsoft Office",
+                "skill_id": "microsoft office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "professionalism",
+                "canonical_skill": "Professionalism",
+                "skill_id": "professionalism",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "recruitment",
+                "canonical_skill": "Recruitment",
+                "skill_id": "recruitment",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "training",
+                "canonical_skill": "Training",
+                "skill_id": "training",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "onboarding",
+                "canonical_skill": "Onboarding",
+                "skill_id": "onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "performance management",
+                "canonical_skill": "Performance Management",
+                "skill_id": "performance management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS (Ceridian/Dayforce)",
+                "canonical_skill": "Hris (Ceridian/Dayforce)",
+                "skill_id": "hris (ceridian/dayforce)",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "benefits administration",
+                "canonical_skill": "Benefits Administration",
+                "skill_id": "benefits administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "knowledge of HR laws",
+                "canonical_skill": "Knowledge Of Hr Laws",
+                "skill_id": "knowledge of hr laws",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "time management",
+                "canonical_skill": "Time Management",
+                "skill_id": "time management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "confidentiality",
+                "canonical_skill": "Confidentiality",
+                "skill_id": "confidentiality",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "stress management",
+                "canonical_skill": "Stress Management",
+                "skill_id": "stress management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "initiative",
+                "canonical_skill": "Initiative",
+                "skill_id": "initiative",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "relationship building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3906258424,
+        "job_title": "Human Resources Information System Specialist",
+        "raw_job_skills": [
+            "ADP HRIS",
+            "reporting",
+            "data compilation",
+            "Excel",
+            "technology solutions",
+            "compliance knowledge",
+            "collaboration",
+            "communication",
+            "problem solving",
+            "recommendation making",
+            "attention to detail",
+            "self-management",
+            "organizational skills",
+            "data analysis",
+            "HR data metrics",
+            "data cleaning",
+            "data integration",
+            "HRIS configuration",
+            "business requirements gathering",
+            "workflow development"
+        ],
+        "canonical_job_skills": [
+            "Adp Hris",
+            "Reporting",
+            "Data Compilation",
+            "Excel",
+            "Technology Solutions",
+            "Compliance Knowledge",
+            "Collaboration",
+            "Communication",
+            "Problem Solving",
+            "Recommendation Making",
+            "Attention To Detail",
+            "Self-Management",
+            "Organizational Skills",
+            "Data Analysis",
+            "Hr Data Metrics",
+            "Data Cleaning",
+            "Data Integration",
+            "Hris Configuration",
+            "Business Requirements Gathering",
+            "Workflow Development"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "ADP HRIS",
+                "canonical_skill": "Adp Hris",
+                "skill_id": "adp hris",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "reporting",
+                "canonical_skill": "Reporting",
+                "skill_id": "reporting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data compilation",
+                "canonical_skill": "Data Compilation",
+                "skill_id": "data compilation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Excel",
+                "canonical_skill": "Excel",
+                "skill_id": "excel",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "technology solutions",
+                "canonical_skill": "Technology Solutions",
+                "skill_id": "technology solutions",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compliance knowledge",
+                "canonical_skill": "Compliance Knowledge",
+                "skill_id": "compliance knowledge",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "recommendation making",
+                "canonical_skill": "Recommendation Making",
+                "skill_id": "recommendation making",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "self-management",
+                "canonical_skill": "Self-Management",
+                "skill_id": "self-management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR data metrics",
+                "canonical_skill": "Hr Data Metrics",
+                "skill_id": "hr data metrics",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data cleaning",
+                "canonical_skill": "Data Cleaning",
+                "skill_id": "data cleaning",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data integration",
+                "canonical_skill": "Data Integration",
+                "skill_id": "data integration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS configuration",
+                "canonical_skill": "Hris Configuration",
+                "skill_id": "hris configuration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "business requirements gathering",
+                "canonical_skill": "Business Requirements Gathering",
+                "skill_id": "business requirements gathering",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "workflow development",
+                "canonical_skill": "Workflow Development",
+                "skill_id": "workflow development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3891070825,
+        "job_title": "Human Resources Generalist",
+        "raw_job_skills": [
+            "recruitment",
+            "payroll administration",
+            "compliance",
+            "human resources management",
+            "policy adherence",
+            "manufacturing HR experience",
+            "interpersonal skills",
+            "communication",
+            "relationship building",
+            "onboarding",
+            "employee termination",
+            "benefits administration"
+        ],
+        "canonical_job_skills": [
+            "Recruitment",
+            "Payroll Administration",
+            "Compliance",
+            "Human Resources Management",
+            "Policy Adherence",
+            "Manufacturing Hr Experience",
+            "Interpersonal Skills",
+            "Communication",
+            "Relationship Building",
+            "Onboarding",
+            "Employee Termination",
+            "Benefits Administration"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "recruitment",
+                "canonical_skill": "Recruitment",
+                "skill_id": "recruitment",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "payroll administration",
+                "canonical_skill": "Payroll Administration",
+                "skill_id": "payroll administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compliance",
+                "canonical_skill": "Compliance",
+                "skill_id": "compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "human resources management",
+                "canonical_skill": "Human Resources Management",
+                "skill_id": "human resources management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "policy adherence",
+                "canonical_skill": "Policy Adherence",
+                "skill_id": "policy adherence",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "manufacturing HR experience",
+                "canonical_skill": "Manufacturing Hr Experience",
+                "skill_id": "manufacturing hr experience",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "interpersonal skills",
+                "canonical_skill": "Interpersonal Skills",
+                "skill_id": "interpersonal skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "relationship building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "onboarding",
+                "canonical_skill": "Onboarding",
+                "skill_id": "onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee termination",
+                "canonical_skill": "Employee Termination",
+                "skill_id": "employee termination",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "benefits administration",
+                "canonical_skill": "Benefits Administration",
+                "skill_id": "benefits administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3901949090,
+        "job_title": "Human Resources Project Manager",
+        "raw_job_skills": [
+            "Project Documentation",
+            "Communication",
+            "Stakeholder Management",
+            "Relationship Building",
+            "Problem Solving",
+            "Team Collaboration",
+            "Leadership",
+            "Adaptability",
+            "HR Project Management",
+            "Smartsheets",
+            "Creating HR Training Programs",
+            "Creating HR Communications",
+            "Managing Complex Employee Events",
+            "Change Management",
+            "Risk Management",
+            "PMP Certification",
+            "SHRM-CP Certification",
+            "Confidentiality"
+        ],
+        "canonical_job_skills": [
+            "Project Documentation",
+            "Communication",
+            "Stakeholder Management",
+            "Relationship Building",
+            "Problem Solving",
+            "Team Collaboration",
+            "Leadership",
+            "Adaptability",
+            "Hr Project Management",
+            "Smartsheets",
+            "Creating Hr Training Programs",
+            "Creating Hr Communications",
+            "Managing Complex Employee Events",
+            "Change Management",
+            "Risk Management",
+            "Pmp Certification",
+            "Shrm-Cp Certification",
+            "Confidentiality"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Project Documentation",
+                "canonical_skill": "Project Documentation",
+                "skill_id": "project documentation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Stakeholder Management",
+                "canonical_skill": "Stakeholder Management",
+                "skill_id": "stakeholder management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Relationship Building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem Solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Team Collaboration",
+                "canonical_skill": "Team Collaboration",
+                "skill_id": "team collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR Project Management",
+                "canonical_skill": "Hr Project Management",
+                "skill_id": "hr project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Smartsheets",
+                "canonical_skill": "Smartsheets",
+                "skill_id": "smartsheets",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Creating HR Training Programs",
+                "canonical_skill": "Creating Hr Training Programs",
+                "skill_id": "creating hr training programs",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Creating HR Communications",
+                "canonical_skill": "Creating Hr Communications",
+                "skill_id": "creating hr communications",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Managing Complex Employee Events",
+                "canonical_skill": "Managing Complex Employee Events",
+                "skill_id": "managing complex employee events",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Change Management",
+                "canonical_skill": "Change Management",
+                "skill_id": "change management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Risk Management",
+                "canonical_skill": "Risk Management",
+                "skill_id": "risk management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "PMP Certification",
+                "canonical_skill": "Pmp Certification",
+                "skill_id": "pmp certification",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "SHRM-CP Certification",
+                "canonical_skill": "Shrm-Cp Certification",
+                "skill_id": "shrm-cp certification",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Confidentiality",
+                "canonical_skill": "Confidentiality",
+                "skill_id": "confidentiality",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3903461892,
+        "job_title": "Human Resources Information System Partner III",
+        "raw_job_skills": [
+            "HRIS Configuration",
+            "Data Analysis",
+            "Process Improvement",
+            "Communication",
+            "Collaboration",
+            "Problem Solving",
+            "Mentoring",
+            "Customer Service",
+            "Diplomacy",
+            "Consulting",
+            "UKG Pro",
+            "UKG Workforce Management",
+            "Business Intelligence",
+            "Cognos Reporting",
+            "Technical Support"
+        ],
+        "canonical_job_skills": [
+            "Hris Configuration",
+            "Data Analysis",
+            "Process Improvement",
+            "Communication",
+            "Collaboration",
+            "Problem Solving",
+            "Mentoring",
+            "Customer Service",
+            "Diplomacy",
+            "Consulting",
+            "Ukg Pro",
+            "Ukg Workforce Management",
+            "Business Intelligence",
+            "Cognos Reporting",
+            "Technical Support"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "HRIS Configuration",
+                "canonical_skill": "Hris Configuration",
+                "skill_id": "hris configuration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Data Analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Process Improvement",
+                "canonical_skill": "Process Improvement",
+                "skill_id": "process improvement",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem Solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Mentoring",
+                "canonical_skill": "Mentoring",
+                "skill_id": "mentoring",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Customer Service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Diplomacy",
+                "canonical_skill": "Diplomacy",
+                "skill_id": "diplomacy",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Consulting",
+                "canonical_skill": "Consulting",
+                "skill_id": "consulting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "UKG Pro",
+                "canonical_skill": "Ukg Pro",
+                "skill_id": "ukg pro",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "UKG Workforce Management",
+                "canonical_skill": "Ukg Workforce Management",
+                "skill_id": "ukg workforce management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Business Intelligence",
+                "canonical_skill": "Business Intelligence",
+                "skill_id": "business intelligence",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Cognos Reporting",
+                "canonical_skill": "Cognos Reporting",
+                "skill_id": "cognos reporting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Technical Support",
+                "canonical_skill": "Technical Support",
+                "skill_id": "technical support",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3891073623,
+        "job_title": "Human Resources Specialist",
+        "raw_job_skills": [
+            "HR administration",
+            "onboarding",
+            "policy development",
+            "Bachelor's degree",
+            "customer service",
+            "relationship building",
+            "problem solving",
+            "communication",
+            "self-motivation",
+            "teamwork",
+            "flexibility",
+            "autonomy",
+            "job description creation",
+            "HR consulting",
+            "CRM management",
+            "reference checks",
+            "background checks",
+            "drug screenings",
+            "valid driver's license"
+        ],
+        "canonical_job_skills": [
+            "Hr Administration",
+            "Onboarding",
+            "Policy Development",
+            "Bachelor'S Degree",
+            "Customer Service",
+            "Relationship Building",
+            "Problem Solving",
+            "Communication",
+            "Self-Motivation",
+            "Teamwork",
+            "Flexibility",
+            "Autonomy",
+            "Job Description Creation",
+            "Hr Consulting",
+            "Crm Management",
+            "Reference Checks",
+            "Background Checks",
+            "Drug Screenings",
+            "Valid Driver'S License"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "HR administration",
+                "canonical_skill": "Hr Administration",
+                "skill_id": "hr administration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "onboarding",
+                "canonical_skill": "Onboarding",
+                "skill_id": "onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "policy development",
+                "canonical_skill": "Policy Development",
+                "skill_id": "policy development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Bachelor's degree",
+                "canonical_skill": "Bachelor'S Degree",
+                "skill_id": "bachelor's degree",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "customer service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "relationship building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "self-motivation",
+                "canonical_skill": "Self-Motivation",
+                "skill_id": "self-motivation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "flexibility",
+                "canonical_skill": "Flexibility",
+                "skill_id": "flexibility",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "autonomy",
+                "canonical_skill": "Autonomy",
+                "skill_id": "autonomy",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "job description creation",
+                "canonical_skill": "Job Description Creation",
+                "skill_id": "job description creation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR consulting",
+                "canonical_skill": "Hr Consulting",
+                "skill_id": "hr consulting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "CRM management",
+                "canonical_skill": "Crm Management",
+                "skill_id": "crm management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "reference checks",
+                "canonical_skill": "Reference Checks",
+                "skill_id": "reference checks",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "background checks",
+                "canonical_skill": "Background Checks",
+                "skill_id": "background checks",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "drug screenings",
+                "canonical_skill": "Drug Screenings",
+                "skill_id": "drug screenings",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "valid driver's license",
+                "canonical_skill": "Valid Driver'S License",
+                "skill_id": "valid driver's license",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3894573937,
+        "job_title": "Human Resources Generalist",
+        "raw_job_skills": [
+            "HRIS systems",
+            "Microsoft Office",
+            "data analysis",
+            "project management",
+            "onboarding",
+            "training development",
+            "conflict resolution",
+            "communication",
+            "problem solving",
+            "relationship building",
+            "organizational skills",
+            "critical thinking",
+            "independent thinking",
+            "attention to detail",
+            "employment law",
+            "customer service"
+        ],
+        "canonical_job_skills": [
+            "Hris Systems",
+            "Microsoft Office",
+            "Data Analysis",
+            "Project Management",
+            "Onboarding",
+            "Training Development",
+            "Conflict Resolution",
+            "Communication",
+            "Problem Solving",
+            "Relationship Building",
+            "Organizational Skills",
+            "Critical Thinking",
+            "Independent Thinking",
+            "Attention To Detail",
+            "Employment Law",
+            "Customer Service"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "HRIS systems",
+                "canonical_skill": "Hris Systems",
+                "skill_id": "hris systems",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Office",
+                "canonical_skill": "Microsoft Office",
+                "skill_id": "microsoft office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "project management",
+                "canonical_skill": "Project Management",
+                "skill_id": "project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "onboarding",
+                "canonical_skill": "Onboarding",
+                "skill_id": "onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "training development",
+                "canonical_skill": "Training Development",
+                "skill_id": "training development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "conflict resolution",
+                "canonical_skill": "Conflict Resolution",
+                "skill_id": "conflict resolution",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "relationship building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "critical thinking",
+                "canonical_skill": "Critical Thinking",
+                "skill_id": "critical thinking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "independent thinking",
+                "canonical_skill": "Independent Thinking",
+                "skill_id": "independent thinking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employment law",
+                "canonical_skill": "Employment Law",
+                "skill_id": "employment law",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "customer service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3901372502,
+        "job_title": "Human Resources Coordinator",
+        "raw_job_skills": [
+            "HR experience",
+            "HR systems (SuccessFactors, Workday, SAP)",
+            "Workforce planning",
+            "Advanced Excel",
+            "PowerPoint",
+            "Budget control",
+            "Financial measures",
+            "Hiring procedures",
+            "Internal communication reporting",
+            "Analytical skills",
+            "Ability to thrive under pressure",
+            "Multi-tasking",
+            "Attention to detail",
+            "Proactive",
+            "Self-motivated",
+            "Flexible attitude",
+            "Collaboration",
+            "Communication",
+            "International teamwork",
+            "Spanish speaking"
+        ],
+        "canonical_job_skills": [
+            "Hr Experience",
+            "Hr Systems (Successfactors, Workday, Sap)",
+            "Workforce Planning",
+            "Advanced Excel",
+            "Powerpoint",
+            "Budget Control",
+            "Financial Measures",
+            "Hiring Procedures",
+            "Internal Communication Reporting",
+            "Analytical Skills",
+            "Ability To Thrive Under Pressure",
+            "Multi-Tasking",
+            "Attention To Detail",
+            "Proactive",
+            "Self-Motivated",
+            "Flexible Attitude",
+            "Collaboration",
+            "Communication",
+            "International Teamwork",
+            "Spanish Speaking"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "HR experience",
+                "canonical_skill": "Hr Experience",
+                "skill_id": "hr experience",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR systems (SuccessFactors, Workday, SAP)",
+                "canonical_skill": "Hr Systems (Successfactors, Workday, Sap)",
+                "skill_id": "hr systems (successfactors, workday, sap)",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Workforce planning",
+                "canonical_skill": "Workforce Planning",
+                "skill_id": "workforce planning",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Advanced Excel",
+                "canonical_skill": "Advanced Excel",
+                "skill_id": "advanced excel",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "PowerPoint",
+                "canonical_skill": "Powerpoint",
+                "skill_id": "powerpoint",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Budget control",
+                "canonical_skill": "Budget Control",
+                "skill_id": "budget control",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Financial measures",
+                "canonical_skill": "Financial Measures",
+                "skill_id": "financial measures",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Hiring procedures",
+                "canonical_skill": "Hiring Procedures",
+                "skill_id": "hiring procedures",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Internal communication reporting",
+                "canonical_skill": "Internal Communication Reporting",
+                "skill_id": "internal communication reporting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Analytical skills",
+                "canonical_skill": "Analytical Skills",
+                "skill_id": "analytical skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Ability to thrive under pressure",
+                "canonical_skill": "Ability To Thrive Under Pressure",
+                "skill_id": "ability to thrive under pressure",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Multi-tasking",
+                "canonical_skill": "Multi-Tasking",
+                "skill_id": "multi-tasking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Attention to detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Proactive",
+                "canonical_skill": "Proactive",
+                "skill_id": "proactive",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Self-motivated",
+                "canonical_skill": "Self-Motivated",
+                "skill_id": "self-motivated",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Flexible attitude",
+                "canonical_skill": "Flexible Attitude",
+                "skill_id": "flexible attitude",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "International teamwork",
+                "canonical_skill": "International Teamwork",
+                "skill_id": "international teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Spanish speaking",
+                "canonical_skill": "Spanish Speaking",
+                "skill_id": "spanish speaking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3901176444,
+        "job_title": "Director of Human Resources",
+        "raw_job_skills": [
+            "Human Resources Management",
+            "Employee Relations",
+            "Compliance with Labor Laws",
+            "MS Office",
+            "HRIS Systems",
+            "Training and Development",
+            "Policy Development",
+            "Recruitment Strategies",
+            "Data Analysis",
+            "Project Management",
+            "Communication",
+            "Leadership",
+            "Organizational Skills",
+            "Teamwork",
+            "Problem Solving",
+            "Confidentiality",
+            "Flexibility",
+            "Mentoring",
+            "Interpersonal Skills",
+            "Adaptability"
+        ],
+        "canonical_job_skills": [
+            "Human Resources Management",
+            "Employee Relations",
+            "Compliance With Labor Laws",
+            "Ms Office",
+            "Hris Systems",
+            "Training And Development",
+            "Policy Development",
+            "Recruitment Strategies",
+            "Data Analysis",
+            "Project Management",
+            "Communication",
+            "Leadership",
+            "Organizational Skills",
+            "Teamwork",
+            "Problem Solving",
+            "Confidentiality",
+            "Flexibility",
+            "Mentoring",
+            "Interpersonal Skills",
+            "Adaptability"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Human Resources Management",
+                "canonical_skill": "Human Resources Management",
+                "skill_id": "human resources management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Employee Relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Compliance with Labor Laws",
+                "canonical_skill": "Compliance With Labor Laws",
+                "skill_id": "compliance with labor laws",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "MS Office",
+                "canonical_skill": "Ms Office",
+                "skill_id": "ms office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS Systems",
+                "canonical_skill": "Hris Systems",
+                "skill_id": "hris systems",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Training and Development",
+                "canonical_skill": "Training And Development",
+                "skill_id": "training and development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Policy Development",
+                "canonical_skill": "Policy Development",
+                "skill_id": "policy development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Recruitment Strategies",
+                "canonical_skill": "Recruitment Strategies",
+                "skill_id": "recruitment strategies",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Data Analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Project Management",
+                "canonical_skill": "Project Management",
+                "skill_id": "project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Organizational Skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Problem Solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Confidentiality",
+                "canonical_skill": "Confidentiality",
+                "skill_id": "confidentiality",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Flexibility",
+                "canonical_skill": "Flexibility",
+                "skill_id": "flexibility",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Mentoring",
+                "canonical_skill": "Mentoring",
+                "skill_id": "mentoring",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Interpersonal Skills",
+                "canonical_skill": "Interpersonal Skills",
+                "skill_id": "interpersonal skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905824247,
+        "job_title": "Human Resources Generalist",
+        "raw_job_skills": [
+            "employee relations",
+            "training",
+            "employment",
+            "benefits management",
+            "payroll functions",
+            "Microsoft Excel",
+            "Microsoft Word",
+            "budget management",
+            "reporting",
+            "pre-employment screening",
+            "onboarding",
+            "communication",
+            "problem solving",
+            "detail-oriented",
+            "multi-tasking",
+            "interpersonal skills",
+            "flexibility",
+            "teamwork",
+            "time management",
+            "customer service",
+            "compliance",
+            "HRIS software",
+            "Microsoft Outlook",
+            "ISO standards",
+            "patience"
+        ],
+        "canonical_job_skills": [
+            "Employee Relations",
+            "Training",
+            "Employment",
+            "Benefits Management",
+            "Payroll Functions",
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Budget Management",
+            "Reporting",
+            "Pre-Employment Screening",
+            "Onboarding",
+            "Communication",
+            "Problem Solving",
+            "Detail-Oriented",
+            "Multi-Tasking",
+            "Interpersonal Skills",
+            "Flexibility",
+            "Teamwork",
+            "Time Management",
+            "Customer Service",
+            "Compliance",
+            "Hris Software",
+            "Microsoft Outlook",
+            "Iso Standards",
+            "Patience"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "employee relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "training",
+                "canonical_skill": "Training",
+                "skill_id": "training",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employment",
+                "canonical_skill": "Employment",
+                "skill_id": "employment",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "benefits management",
+                "canonical_skill": "Benefits Management",
+                "skill_id": "benefits management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "payroll functions",
+                "canonical_skill": "Payroll Functions",
+                "skill_id": "payroll functions",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Excel",
+                "canonical_skill": "Microsoft Excel",
+                "skill_id": "microsoft excel",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Word",
+                "canonical_skill": "Microsoft Word",
+                "skill_id": "microsoft word",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "budget management",
+                "canonical_skill": "Budget Management",
+                "skill_id": "budget management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "reporting",
+                "canonical_skill": "Reporting",
+                "skill_id": "reporting",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "pre-employment screening",
+                "canonical_skill": "Pre-Employment Screening",
+                "skill_id": "pre-employment screening",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "onboarding",
+                "canonical_skill": "Onboarding",
+                "skill_id": "onboarding",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "detail-oriented",
+                "canonical_skill": "Detail-Oriented",
+                "skill_id": "detail-oriented",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "multi-tasking",
+                "canonical_skill": "Multi-Tasking",
+                "skill_id": "multi-tasking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "interpersonal skills",
+                "canonical_skill": "Interpersonal Skills",
+                "skill_id": "interpersonal skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "flexibility",
+                "canonical_skill": "Flexibility",
+                "skill_id": "flexibility",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "time management",
+                "canonical_skill": "Time Management",
+                "skill_id": "time management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "customer service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compliance",
+                "canonical_skill": "Compliance",
+                "skill_id": "compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS software",
+                "canonical_skill": "Hris Software",
+                "skill_id": "hris software",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Outlook",
+                "canonical_skill": "Microsoft Outlook",
+                "skill_id": "microsoft outlook",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "ISO standards",
+                "canonical_skill": "Iso Standards",
+                "skill_id": "iso standards",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "patience",
+                "canonical_skill": "Patience",
+                "skill_id": "patience",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905340218,
+        "job_title": "Human Resources Assistant",
+        "raw_job_skills": [
+            "Human Resources",
+            "Microsoft Office",
+            "Organizational Skills",
+            "Clerical Skills",
+            "Communication",
+            "Customer Service",
+            "Proactive Problem Solving",
+            "Professional Attitude",
+            "Team Support",
+            "E-Verify System",
+            "Bilingual (English/Spanish)"
+        ],
+        "canonical_job_skills": [
+            "Human Resources",
+            "Microsoft Office",
+            "Organizational Skills",
+            "Clerical Skills",
+            "Communication",
+            "Customer Service",
+            "Proactive Problem Solving",
+            "Professional Attitude",
+            "Team Support",
+            "E-Verify System",
+            "Bilingual (English/Spanish)"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Human Resources",
+                "canonical_skill": "Human Resources",
+                "skill_id": "human resources",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Office",
+                "canonical_skill": "Microsoft Office",
+                "skill_id": "microsoft office",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Organizational Skills",
+                "canonical_skill": "Organizational Skills",
+                "skill_id": "organizational skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Clerical Skills",
+                "canonical_skill": "Clerical Skills",
+                "skill_id": "clerical skills",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Customer Service",
+                "canonical_skill": "Customer Service",
+                "skill_id": "customer service",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Proactive Problem Solving",
+                "canonical_skill": "Proactive Problem Solving",
+                "skill_id": "proactive problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Professional Attitude",
+                "canonical_skill": "Professional Attitude",
+                "skill_id": "professional attitude",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Team Support",
+                "canonical_skill": "Team Support",
+                "skill_id": "team support",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "E-Verify System",
+                "canonical_skill": "E-Verify System",
+                "skill_id": "e-verify system",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Bilingual (English/Spanish)",
+                "canonical_skill": "Bilingual (English/Spanish)",
+                "skill_id": "bilingual (english/spanish)",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3902344478,
+        "job_title": "Junior Human Resources Consultant",
+        "raw_job_skills": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "Microsoft Excel",
+            "HRIS",
+            "Pivot Tables",
+            "VLOOKUP",
+            "Communication",
+            "Attention to Detail",
+            "Professionalism",
+            "Teamwork",
+            "Positive Attitude",
+            "Adaptability"
+        ],
+        "canonical_job_skills": [
+            "Microsoft Word",
+            "Microsoft Powerpoint",
+            "Microsoft Excel",
+            "Hris",
+            "Pivot Tables",
+            "Vlookup",
+            "Communication",
+            "Attention To Detail",
+            "Professionalism",
+            "Teamwork",
+            "Positive Attitude",
+            "Adaptability"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "Microsoft Word",
+                "canonical_skill": "Microsoft Word",
+                "skill_id": "microsoft word",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft PowerPoint",
+                "canonical_skill": "Microsoft Powerpoint",
+                "skill_id": "microsoft powerpoint",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Microsoft Excel",
+                "canonical_skill": "Microsoft Excel",
+                "skill_id": "microsoft excel",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HRIS",
+                "canonical_skill": "Hris",
+                "skill_id": "hris",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Pivot Tables",
+                "canonical_skill": "Pivot Tables",
+                "skill_id": "pivot tables",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "VLOOKUP",
+                "canonical_skill": "Vlookup",
+                "skill_id": "vlookup",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Attention to Detail",
+                "canonical_skill": "Attention To Detail",
+                "skill_id": "attention to detail",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Professionalism",
+                "canonical_skill": "Professionalism",
+                "skill_id": "professionalism",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Teamwork",
+                "canonical_skill": "Teamwork",
+                "skill_id": "teamwork",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Positive Attitude",
+                "canonical_skill": "Positive Attitude",
+                "skill_id": "positive attitude",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "Adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3905690261,
+        "job_title": "Human Resources Business Partner",
+        "raw_job_skills": [
+            "industrial relations",
+            "human resources management",
+            "employee relations",
+            "project management",
+            "data analysis",
+            "negotiation",
+            "HR operational planning",
+            "people development",
+            "communication",
+            "relationship building",
+            "problem solving",
+            "collaboration",
+            "strategic thinking",
+            "leadership",
+            "adaptability",
+            "influence",
+            "empathy",
+            "organizational design",
+            "compliance",
+            "cultural awareness"
+        ],
+        "canonical_job_skills": [
+            "Industrial Relations",
+            "Human Resources Management",
+            "Employee Relations",
+            "Project Management",
+            "Data Analysis",
+            "Negotiation",
+            "Hr Operational Planning",
+            "People Development",
+            "Communication",
+            "Relationship Building",
+            "Problem Solving",
+            "Collaboration",
+            "Strategic Thinking",
+            "Leadership",
+            "Adaptability",
+            "Influence",
+            "Empathy",
+            "Organizational Design",
+            "Compliance",
+            "Cultural Awareness"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "industrial relations",
+                "canonical_skill": "Industrial Relations",
+                "skill_id": "industrial relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "human resources management",
+                "canonical_skill": "Human Resources Management",
+                "skill_id": "human resources management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee relations",
+                "canonical_skill": "Employee Relations",
+                "skill_id": "employee relations",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "project management",
+                "canonical_skill": "Project Management",
+                "skill_id": "project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "negotiation",
+                "canonical_skill": "Negotiation",
+                "skill_id": "negotiation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "HR operational planning",
+                "canonical_skill": "Hr Operational Planning",
+                "skill_id": "hr operational planning",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "people development",
+                "canonical_skill": "People Development",
+                "skill_id": "people development",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "relationship building",
+                "canonical_skill": "Relationship Building",
+                "skill_id": "relationship building",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "strategic thinking",
+                "canonical_skill": "Strategic Thinking",
+                "skill_id": "strategic thinking",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "influence",
+                "canonical_skill": "Influence",
+                "skill_id": "influence",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "empathy",
+                "canonical_skill": "Empathy",
+                "skill_id": "empathy",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational design",
+                "canonical_skill": "Organizational Design",
+                "skill_id": "organizational design",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "compliance",
+                "canonical_skill": "Compliance",
+                "skill_id": "compliance",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "cultural awareness",
+                "canonical_skill": "Cultural Awareness",
+                "skill_id": "cultural awareness",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    },
+    {
+        "job_id": 3900984023,
+        "job_title": "Human Resources Solutions Manager",
+        "raw_job_skills": [
+            "project management",
+            "data analysis",
+            "business acumen",
+            "employee engagement strategies",
+            "leadership",
+            "collaboration",
+            "communication",
+            "problem solving",
+            "strategic agility",
+            "time management",
+            "adaptability",
+            "self-motivation",
+            "continuous improvement mindset",
+            "agile methodologies",
+            "organizational change management",
+            "risk analysis"
+        ],
+        "canonical_job_skills": [
+            "Project Management",
+            "Data Analysis",
+            "Business Acumen",
+            "Employee Engagement Strategies",
+            "Leadership",
+            "Collaboration",
+            "Communication",
+            "Problem Solving",
+            "Strategic Agility",
+            "Time Management",
+            "Adaptability",
+            "Self-Motivation",
+            "Continuous Improvement Mindset",
+            "Agile Methodologies",
+            "Organizational Change Management",
+            "Risk Analysis"
+        ],
+        "ontology_mappings": [
+            {
+                "raw_skill": "project management",
+                "canonical_skill": "Project Management",
+                "skill_id": "project management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "data analysis",
+                "canonical_skill": "Data Analysis",
+                "skill_id": "data analysis",
+                "category": "Data Science",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "business acumen",
+                "canonical_skill": "Business Acumen",
+                "skill_id": "business acumen",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "employee engagement strategies",
+                "canonical_skill": "Employee Engagement Strategies",
+                "skill_id": "employee engagement strategies",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "leadership",
+                "canonical_skill": "Leadership",
+                "skill_id": "leadership",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "collaboration",
+                "canonical_skill": "Collaboration",
+                "skill_id": "collaboration",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "communication",
+                "canonical_skill": "Communication",
+                "skill_id": "communication",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "problem solving",
+                "canonical_skill": "Problem Solving",
+                "skill_id": "problem solving",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "strategic agility",
+                "canonical_skill": "Strategic Agility",
+                "skill_id": "strategic agility",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "time management",
+                "canonical_skill": "Time Management",
+                "skill_id": "time management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "adaptability",
+                "canonical_skill": "Adaptability",
+                "skill_id": "adaptability",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "self-motivation",
+                "canonical_skill": "Self-Motivation",
+                "skill_id": "self-motivation",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "continuous improvement mindset",
+                "canonical_skill": "Continuous Improvement Mindset",
+                "skill_id": "continuous improvement mindset",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "agile methodologies",
+                "canonical_skill": "Agile Methodologies",
+                "skill_id": "agile methodologies",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "organizational change management",
+                "canonical_skill": "Organizational Change Management",
+                "skill_id": "organizational change management",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            },
+            {
+                "raw_skill": "risk analysis",
+                "canonical_skill": "Risk Analysis",
+                "skill_id": "risk analysis",
+                "category": "General Skill",
+                "mapping_status": "MAPPED",
+                "mapping_method": "ALIAS_MATCH"
+            }
+        ]
+    }
+]
